@@ -10,6 +10,7 @@ public class DemoApplication {
 		SpringApplication.run(DemoApplication.class, args);
 		System.out.println("test");
 		System.out.println("merge");
+		System.out.println("Application Started....");
 		System.out.println("Application Started...");
 	}
 
